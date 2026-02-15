@@ -49,16 +49,18 @@ const AppShowcase = () => {
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper">
-              <img src="/images/job-portal.png" alt="Job Portal App" 
-                // className="rounded-lg shadow-lg" 
-              />
+              <img src="/images/blog_management_system.png" alt="Blog Management System" />
             </div>
             <div className="text-content">
               <h2>
-                Job Portal - A platform connecting job seekers with opportunities
+                <a href="https://blog-management-system-six.vercel.app" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400 transition-colors">
+                  Blog Management System
+                </a>
+                <span className="text-sm text-white-50 ml-2">| Node.js, Express.js, MongoDB</span>
               </h2>
               <p className="text-white-50 md:text-xl">
-                Built with React, Node.js, and MongoDB, this app features job listings, user profiles, and application tracking.
+                A backend-heavy content management system with full CRUD operations, RESTful APIs, secure JWT authentication, 
+                Bcrypt password hashing, Mongoose schema validation, and slug-based URL routing for SEO.
               </p>
             </div>
           </div>
@@ -68,18 +70,27 @@ const AppShowcase = () => {
               <div className="image-wrapper bg-[#FFEFDB]">
                 <img
                   src="/images/Muzik.png"
-                  alt="Music app"
-                
+                  alt="URL Shortener Service"
                 />
               </div>
-              <h2>Music App - Stream Your Favorite Tunes</h2>
+              <h2>
+                <a href="https://github.com/learneraman/URL-Shortener" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400 transition-colors">
+                  URL Shortener Service
+                </a>
+                <span className="text-sm text-white-50 ml-2">| Node.js, Express.js, MongoDB</span>
+              </h2>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
               <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/social-banner.png" alt="Coding Blog" />
+                <img src="/images/Dev_detective.png" alt="Dev Detective" />
               </div>
-              <h2>Coding Blog - Share Your Knowledge with the World</h2>
+              <h2>
+                <a href="https://github.com/learneraman/DevDetectiveProject" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400 transition-colors">
+                  Dev Detective (GitHub Profiler)
+                </a>
+                <span className="text-sm text-white-50 ml-2">| React.js, Tailwind CSS, GitHub API</span>
+              </h2>
             </div>
           </div>
         </div>

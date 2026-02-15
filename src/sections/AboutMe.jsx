@@ -118,7 +118,7 @@ const AboutMe = () => {
               <div className="relative">
                 <div className="about-image-bg"></div>
                 <img 
-                  src="/images/Photo.jpg" 
+                  src="/images/portfolio_image.jpg" 
                   alt="Developer" 
                   className="about-image"
                 />

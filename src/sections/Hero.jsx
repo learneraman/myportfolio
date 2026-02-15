@@ -51,14 +51,14 @@ const Hero = () => {
             </div>
 
             <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-              Hi, I’m Aditya, a developer based in India with a passion for
+              Hi, I'm Aman Paliwal, a developer based in India with a passion for
               code.
             </p>
 
             {/* Social Links */}
             <div className="flex items-center gap-4 relative z-10">
               <a 
-                href="https://github.com/Addii155" 
+                href="https://github.com/learneraman" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 bg-black-200/50 rounded-lg border border-white/10 hover:border-blue-500/50 transition-all duration-300 group"
@@ -72,7 +72,7 @@ const Hero = () => {
               </a>
               
               <a 
-                href="https://www.linkedin.com/in/aditya1411" 
+                href="https://www.linkedin.com/in/aman-paliwal700/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 bg-black-200/50 rounded-lg border border-white/10 hover:border-blue-500/50 transition-all duration-300 group"
@@ -86,7 +86,7 @@ const Hero = () => {
               </a>
               
               <a 
-                href="https://drive.google.com/file/d/1RV1k46dvKXDw6OwRuKxOaU8PoW7HP0jJ/view?usp=sharing" 
+                href="/Aman_Paliwal_Resume.pdf" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 bg-black-200/50 rounded-lg border border-white/10 hover:border-blue-500/50 transition-all duration-300 group"
