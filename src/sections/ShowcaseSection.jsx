@@ -69,12 +69,12 @@ const AppShowcase = () => {
             <div className="project" ref={libraryRef}>
               <div className="image-wrapper bg-[#FFEFDB]">
                 <img
-                  src="/images/Muzik.png"
+                  src="/images/url-shortner.png"
                   alt="URL Shortener Service"
                 />
               </div>
               <h2>
-                <a href="https://github.com/learneraman/URL-Shortener" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400 transition-colors">
+                <a href="https://url-shortener-qavy.onrender.com/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400 transition-colors">
                   URL Shortener Service
                 </a>
                 <span className="text-sm text-white-50 ml-2">| Node.js, Express.js, MongoDB</span>
